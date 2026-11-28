@@ -4268,8 +4268,17 @@
         <path name="headphones" />
     </path>
 
+    <!-- The CAF HAL adds no camcorder gain of its own; use the main-mic gain
+         of handset-mic so camera video is recorded at the same level. -->
     <path name="camcorder-mic">
-        <path name="camcorder-main-mic" />
+        <path name="main-mic" />
+        <ctl name="TX_DEC0 Volume" value="104" />
+        <ctl name="ADC1 Volume" value="10" />
+    </path>
+
+    <!-- CAF selects unprocessed-mic; without it no microphone is routed. -->
+    <path name="unprocessed-mic">
+        <path name="unprocessed-main-mic" />
     </path>
 
     <path name="voice-call">
