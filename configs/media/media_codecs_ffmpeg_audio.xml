@@ -15,6 +15,18 @@
             <Limit name="sample-rate" ranges="16000,22050,24000,32000,44100,48000" />
             <Limit name="bitrate" range="32000-6144000" />
         </MediaCodec>
+        <MediaCodec name="c2.ffmpeg.truehd.decoder" type="audio/vnd.dolby.mlp">
+            <Attribute name="software-codec" />
+            <Limit name="channel-count" max="8" />
+            <Limit name="sample-rate" ranges="48000,96000,192000" />
+            <Limit name="bitrate" range="8000-18000000" />
+        </MediaCodec>
+        <MediaCodec name="c2.ffmpeg.truehd.media3.decoder" type="audio/true-hd">
+            <Attribute name="software-codec" />
+            <Limit name="channel-count" max="8" />
+            <Limit name="sample-rate" ranges="48000,96000,192000" />
+            <Limit name="bitrate" range="8000-18000000" />
+        </MediaCodec>
         <MediaCodec name="c2.ffmpeg.dts.decoder" type="audio/vnd.dts">
             <Attribute name="software-codec" />
             <Limit name="channel-count" max="6" />
