@@ -21,5 +21,11 @@
             <Limit name="sample-rate" ranges="44100,48000" />
             <Limit name="bitrate" range="96000-1524000" />
         </MediaCodec>
+        <MediaCodec name="c2.ffmpeg.dts.hd.decoder" type="audio/vnd.dts.hd">
+            <Attribute name="software-codec" />
+            <Limit name="channel-count" max="8" />
+            <Limit name="sample-rate" ranges="44100,48000,88200,96000,176400,192000" />
+            <Limit name="bitrate" range="96000-24500000" />
+        </MediaCodec>
     </Decoders>
 </Included>
